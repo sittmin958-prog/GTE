@@ -1,0 +1,117 @@
+INSERT INTO accounts (code, name, type, normal_side, main_group, sub_group, report_type, is_header) VALUES
+  -- 500. Non Current Asset (SOFP)
+  ('500-0000', '500. Non Current Asset', 'asset', 'debit', '500. Non Current Asset', NULL, 'SOFP', TRUE),
+  ('500-1000', 'Property, Plant & Equipment', 'asset', 'debit', '500. Non Current Asset', 'Property, Plant & Equipment', 'SOFP', TRUE),
+  ('500-1010', 'Building at Cost', 'asset', 'debit', '500. Non Current Asset', 'Property, Plant & Equipment', 'SOFP', FALSE),
+  ('500-1020', 'Furniture & Fittings at Cost', 'asset', 'debit', '500. Non Current Asset', 'Property, Plant & Equipment', 'SOFP', FALSE),
+  ('500-1030', 'TV,CCTV & Security System at Cost', 'asset', 'debit', '500. Non Current Asset', 'Property, Plant & Equipment', 'SOFP', FALSE),
+  ('500-1040', 'Air Con & Installation at Cost', 'asset', 'debit', '500. Non Current Asset', 'Property, Plant & Equipment', 'SOFP', FALSE),
+  ('500-1050', 'Service Machinery & Tools at Cost', 'asset', 'debit', '500. Non Current Asset', 'Property, Plant & Equipment', 'SOFP', FALSE),
+  ('500-1060', 'Solar System & Accessories at Cost', 'asset', 'debit', '500. Non Current Asset', 'Property, Plant & Equipment', 'SOFP', FALSE),
+  ('500-1070', 'Computer & IT Accessories at Cost', 'asset', 'debit', '500. Non Current Asset', 'Property, Plant & Equipment', 'SOFP', FALSE),
+  ('500-1080', 'Motor Vehicle at Cost', 'asset', 'debit', '500. Non Current Asset', 'Property, Plant & Equipment', 'SOFP', FALSE),
+  ('500-1090', 'Land', 'asset', 'debit', '500. Non Current Asset', 'Property, Plant & Equipment', 'SOFP', FALSE),
+
+  ('500-2000', 'Accumulated Depreciation', 'asset', 'credit', '500. Non Current Asset', 'Accumulated Depreciation', 'SOFP', TRUE),
+  ('500-2010', 'Acc Dep - Building', 'asset', 'credit', '500. Non Current Asset', 'Accumulated Depreciation', 'SOFP', FALSE),
+  ('500-2020', 'Acc Dep - Furniture & Fitting', 'asset', 'credit', '500. Non Current Asset', 'Accumulated Depreciation', 'SOFP', FALSE),
+  ('500-2030', 'Acc Dep - TV,CCTV & Security System', 'asset', 'credit', '500. Non Current Asset', 'Accumulated Depreciation', 'SOFP', FALSE),
+  ('500-2040', 'Acc Dep - Air Con & Installation', 'asset', 'credit', '500. Non Current Asset', 'Accumulated Depreciation', 'SOFP', FALSE),
+  ('500-2050', 'Acc Dep - Service Machinery & Tools', 'asset', 'credit', '500. Non Current Asset', 'Accumulated Depreciation', 'SOFP', FALSE),
+  ('500-2060', 'Acc Dep - Solar System & Accessories', 'asset', 'credit', '500. Non Current Asset', 'Accumulated Depreciation', 'SOFP', FALSE),
+  ('500-2070', 'Acc Dep - Computer & IT Accessories', 'asset', 'credit', '500. Non Current Asset', 'Accumulated Depreciation', 'SOFP', FALSE),
+  ('500-2080', 'Acc Dep - Motor Vehicle at Cost', 'asset', 'credit', '500. Non Current Asset', 'Accumulated Depreciation', 'SOFP', FALSE),
+
+  -- 200. Current Asset (SOFP)
+  ('200-0000', '200. Current Asset', 'asset', 'debit', '200. Current Asset', NULL, 'SOFP', TRUE),
+  ('200-1000', 'Cash & Cash Equivalents', 'asset', 'debit', '200. Current Asset', 'Cash & Cash Equivalents', 'SOFP', TRUE),
+  ('200-1001', 'Petty Cash', 'asset', 'debit', '200. Current Asset', 'Cash & Cash Equivalents', 'SOFP', FALSE),
+  ('200-1002', 'Cash', 'asset', 'debit', '200. Current Asset', 'Cash & Cash Equivalents', 'SOFP', FALSE),
+  ('200-1003', 'KBZ Bank', 'asset', 'debit', '200. Current Asset', 'Cash & Cash Equivalents', 'SOFP', FALSE),
+  ('200-1004', 'KBZ Pay', 'asset', 'debit', '200. Current Asset', 'Cash & Cash Equivalents', 'SOFP', FALSE),
+  ('200-1005', 'AYA Pay', 'asset', 'debit', '200. Current Asset', 'Cash & Cash Equivalents', 'SOFP', FALSE),
+  ('200-1006', 'AYA Bank', 'asset', 'debit', '200. Current Asset', 'Cash & Cash Equivalents', 'SOFP', FALSE),
+  ('200-1007', 'UAB Bank', 'asset', 'debit', '200. Current Asset', 'Cash & Cash Equivalents', 'SOFP', FALSE),
+
+  ('200-2000', 'Inventories', 'asset', 'debit', '200. Current Asset', 'Inventories', 'SOFP', TRUE),
+  ('200-2001', 'Inventory - Used / Pre-Owned Cars', 'asset', 'debit', '200. Current Asset', 'Inventories', 'SOFP', FALSE),
+  ('200-2002', 'Inventory - Brand New Cars', 'asset', 'debit', '200. Current Asset', 'Inventories', 'SOFP', FALSE),
+  ('200-2003', 'Inventory - Spare Parts & Accessories', 'asset', 'debit', '200. Current Asset', 'Inventories', 'SOFP', FALSE),
+  ('200-2004', 'Inventory - Lubricants & Engine Oils', 'asset', 'debit', '200. Current Asset', 'Inventories', 'SOFP', FALSE),
+
+  ('200-3000', 'Trade Receivable & Other Receivables', 'asset', 'debit', '200. Current Asset', 'Trade Receivable & Other Receivables', 'SOFP', TRUE),
+  ('200-3001', 'Trade Receivable - Car Buyers', 'asset', 'debit', '200. Current Asset', 'Trade Receivable & Other Receivables', 'SOFP', FALSE),
+  ('200-3002', 'Trade Receivable - Parts & Workshop Customers', 'asset', 'debit', '200. Current Asset', 'Trade Receivable & Other Receivables', 'SOFP', FALSE),
+  ('200-3003', 'Trade Receivable - The Learning House Education Centre', 'asset', 'debit', '200. Current Asset', 'Trade Receivable & Other Receivables', 'SOFP', FALSE),
+  ('200-3004', 'Advance Payments to Car & Parts Suppliers', 'asset', 'debit', '200. Current Asset', 'Trade Receivable & Other Receivables', 'SOFP', FALSE),
+
+  -- 700. Liabilities (SOFP)
+  ('700-0000', '700. Liabilities', 'liability', 'credit', '700. Liabilities', NULL, 'SOFP', TRUE),
+  ('700-1000', 'Current Liabilities', 'liability', 'credit', '700. Liabilities', 'Current Liabilities', 'SOFP', TRUE),
+  ('700-1001', 'Trade Payable - Vehicle Suppliers', 'liability', 'credit', '700. Liabilities', 'Current Liabilities', 'SOFP', FALSE),
+  ('700-1002', 'Trade Payable - Spare Parts Suppliers', 'liability', 'credit', '700. Liabilities', 'Current Liabilities', 'SOFP', FALSE),
+  ('700-1003', 'Customer Deposits', 'liability', 'credit', '700. Liabilities', 'Current Liabilities', 'SOFP', FALSE),
+  ('700-1004', 'Tax Payable', 'liability', 'credit', '700. Liabilities', 'Current Liabilities', 'SOFP', FALSE),
+  ('700-1005', 'Trade Payable - The Learning House Educaion Centre', 'liability', 'credit', '700. Liabilities', 'Current Liabilities', 'SOFP', FALSE),
+
+  ('700-2000', 'Non-Current Liabilities', 'liability', 'credit', '700. Liabilities', 'Non-Current Liabilities', 'SOFP', TRUE),
+  ('700-2001', 'Long-Term Loan', 'liability', 'credit', '700. Liabilities', 'Non-Current Liabilities', 'SOFP', FALSE),
+  ('700-2002', 'Loan Payable', 'liability', 'credit', '700. Liabilities', 'Non-Current Liabilities', 'SOFP', FALSE),
+
+  -- 800. Equity (SOFP)
+  ('800-0000', '800. Equity', 'equity', 'credit', '800. Equity', NULL, 'SOFP', TRUE),
+  ('800-1001', 'Capital Investment', 'equity', 'credit', '800. Equity', 'Equity', 'SOFP', FALSE),
+  ('800-1002', 'Retained Earnings', 'equity', 'credit', '800. Equity', 'Equity', 'SOFP', FALSE),
+  ('800-1003', 'Net Profit / (Loss) for Current Year', 'equity', 'credit', '800. Equity', 'Equity', 'SOFP', FALSE),
+  ('800-1004', 'Drawing', 'equity', 'debit', '800. Equity', 'Equity (Contra)', 'SOFP', FALSE),
+  ('800-1005', 'Cash Paid to Owner', 'equity', 'debit', '800. Equity', 'Equity (Contra)', 'SOFP', FALSE),
+
+  -- 100. Revenue (SOPL)
+  ('100-0000', '100. Revenue', 'revenue', 'credit', '100. Revenue', NULL, 'SOPL', TRUE),
+  ('100-1001', 'Revenue - Used Car Sales', 'revenue', 'credit', '100. Revenue', 'Revenue', 'SOPL', FALSE),
+  ('100-1002', 'Revenue - Brand New Car Sales', 'revenue', 'credit', '100. Revenue', 'Revenue', 'SOPL', FALSE),
+  ('100-1003', 'Revenue - Spare Parts Sales', 'revenue', 'credit', '100. Revenue', 'Revenue', 'SOPL', FALSE),
+  ('100-1004', 'Revenue - Lubricants & Engine Oils Sales', 'revenue', 'credit', '100. Revenue', 'Revenue', 'SOPL', FALSE),
+  ('100-1005', 'Revenue - Car Servicing & Maintenance', 'revenue', 'credit', '100. Revenue', 'Revenue', 'SOPL', FALSE),
+
+  -- 300. COGS & 400. Direct Expense (SOPL)
+  ('300-0000', '300. Cost of Goods Sold (COGS)', 'cogs', 'debit', '300. Cost of Goods Sold (COGS)', NULL, 'SOPL', TRUE),
+  ('300-1000', 'Purchase Cost', 'cogs', 'debit', '300. Cost of Goods Sold (COGS)', 'Purchase Cost', 'SOPL', TRUE),
+  ('300-1001', 'Vehicle Purchase Cost', 'cogs', 'debit', '300. Cost of Goods Sold (COGS)', 'Purchase Cost', 'SOPL', FALSE),
+  ('400-2000', '400. Direct Expense', 'cogs', 'debit', '400. Direct Expense', 'Direct Expense', 'SOPL', TRUE),
+  ('400-2001', 'Transporation & Shipping', 'cogs', 'debit', '400. Direct Expense', 'Direct Expense', 'SOPL', FALSE),
+  ('400-2002', 'Custom Duties & Import Tax', 'cogs', 'debit', '400. Direct Expense', 'Direct Expense', 'SOPL', FALSE),
+  ('400-2003', 'Repair & Maintenance Cost', 'cogs', 'debit', '400. Direct Expense', 'Direct Expense', 'SOPL', FALSE),
+  ('400-2004', 'Inspection Expense', 'cogs', 'debit', '400. Direct Expense', 'Direct Expense', 'SOPL', FALSE),
+  ('400-2005', 'Registration & License Fees', 'cogs', 'debit', '400. Direct Expense', 'Direct Expense', 'SOPL', FALSE),
+  ('400-2006', 'Detailing & Polishing Supplies', 'cogs', 'debit', '400. Direct Expense', 'Direct Expense', 'SOPL', FALSE),
+  ('400-2007', 'Broker Paid Fees', 'cogs', 'debit', '400. Direct Expense', 'Direct Expense', 'SOPL', FALSE),
+  ('400-2008', 'Fuel Filling - Sold Car', 'cogs', 'debit', '400. Direct Expense', 'Direct Expense', 'SOPL', FALSE),
+
+  -- 200. Other Income (SOPL)
+  ('200-0000-OI', '200. Other Income', 'revenue', 'credit', '200. Other Income', NULL, 'SOPL', TRUE),
+  ('100-2001', 'Scrap Sale', 'revenue', 'credit', '200. Other Income', 'Other Income', 'SOPL', FALSE),
+  ('100-2002', 'Bank Interest', 'revenue', 'credit', '200. Other Income', 'Other Income', 'SOPL', FALSE),
+  ('100-2003', 'Other Income', 'revenue', 'credit', '200. Other Income', 'Other Income', 'SOPL', FALSE),
+  ('100-2004', 'Discount Received', 'revenue', 'credit', '200. Other Income', 'Other Income', 'SOPL', FALSE),
+  ('100-2005', 'Commission/ Broker Received', 'revenue', 'credit', '200. Other Income', 'Other Income', 'SOPL', FALSE),
+  ('100-2006', 'Loan Interest Received', 'revenue', 'credit', '200. Other Income', 'Other Income', 'SOPL', FALSE),
+  ('100-2007', 'Discount Allowed', 'revenue', 'debit', '200. Other Income', 'Other Income (contra)', 'SOPL', FALSE),
+
+  -- 600. Operating Expenses (SOPL)
+  ('600-0000', '600. Operating Expenses', 'expense', 'debit', '600. Operating Expenses', NULL, 'SOPL', TRUE),
+  ('600-1000', 'Salaries, Wages & Staff Welfare', 'expense', 'debit', '600. Operating Expenses', 'Salaries, Wages & Staff Welfare', 'SOPL', TRUE),
+  ('600-1001', 'BOD Salaries', 'expense', 'debit', '600. Operating Expenses', 'Salaries, Wages & Staff Welfare', 'SOPL', FALSE),
+  ('600-1002', 'Showroom & Office Staff Salaries', 'expense', 'debit', '600. Operating Expenses', 'Salaries, Wages & Staff Welfare', 'SOPL', FALSE),
+  ('600-1003', 'Sales Commission Incentive', 'expense', 'debit', '600. Operating Expenses', 'Salaries, Wages & Staff Welfare', 'SOPL', FALSE),
+  ('600-1004', 'Mechanic & Technician Salaries', 'expense', 'debit', '600. Operating Expenses', 'Salaries, Wages & Staff Welfare', 'SOPL', FALSE),
+  ('600-1008', 'Meal Allowance', 'expense', 'debit', '600. Operating Expenses', 'Salaries, Wages & Staff Welfare', 'SOPL', FALSE),
+  ('600-1009', 'Travelling Expense', 'expense', 'debit', '600. Operating Expenses', 'Salaries, Wages & Staff Welfare', 'SOPL', FALSE),
+  ('600-2004', 'Repair & Maintenance - Vehicle', 'expense', 'debit', '600. Operating Expenses', 'Repair & Maintenance Expense', 'SOPL', FALSE),
+  ('600-2008', 'Repair & Maintenance - Building', 'expense', 'debit', '600. Operating Expenses', 'Repair & Maintenance Expense', 'SOPL', FALSE),
+  ('600-4004', 'Customer & Dealers Entertainment', 'expense', 'debit', '600. Operating Expenses', 'Showroom Expense', 'SOPL', FALSE),
+  ('600-7003', 'Charity & Donation', 'expense', 'debit', '600. Operating Expenses', 'General & Administration Expense', 'SOPL', FALSE),
+  ('600-7014', 'Taxi Charges', 'expense', 'debit', '600. Operating Expenses', 'General & Administration Expense', 'SOPL', FALSE),
+  ('600-8005', 'Land Tax', 'expense', 'debit', '600. Operating Expenses', 'Governmental Expense', 'SOPL', FALSE),
+  ('600-9001', 'Depreciation -Building', 'expense', 'debit', '600. Operating Expenses', 'Depreciation Expense', 'SOPL', FALSE)
+ON CONFLICT (code) DO NOTHING;
